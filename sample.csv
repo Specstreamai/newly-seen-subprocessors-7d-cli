@@ -1,0 +1,51 @@
+company_name,domain,vendor_name,change_signal,first_seen,last_seen,domain_authority,country,hiring_status,source_url
+"Amazon Web Services, Inc.",amazon.com,Amazon Pinpoint,Newly Seen (7 Days),2026-12-05,2026-12-05,86,United States,Not hiring,https://aws.amazon.com/compliance/sub-processors/archived/sub-processors_01092026/
+"Amazon Web Services, Inc.",amazon.com,Amazon Chime,Newly Seen (7 Days),2026-12-05,2026-12-05,86,United States,Not hiring,https://aws.amazon.com/compliance/sub-processors/archived/sub-processors_01092026/
+"Amazon Web Services, Inc.",amazon.com,Amazon Location Service,Newly Seen (7 Days),2026-12-05,2026-12-05,86,United States,Not hiring,https://aws.amazon.com/compliance/sub-processors/archived/sub-processors_01092026/
+"Amazon Web Services, Inc.",amazon.com,Amazon Location Service AWS IoT Core,Newly Seen (7 Days),2026-12-05,2026-12-05,86,United States,Not hiring,https://aws.amazon.com/compliance/sub-processors/archived/sub-processors_01092026/
+"Amazon Web Services, Inc.",amazon.com,Amazon Route 53,Newly Seen (7 Days),2026-12-05,2026-12-05,86,United States,Not hiring,https://aws.amazon.com/compliance/sub-processors/archived/sub-processors_01092026/
+"Amazon Web Services, Inc.",amazon.com,Amazon Lex,Newly Seen (7 Days),2026-12-05,2026-12-05,86,United States,Not hiring,https://aws.amazon.com/compliance/sub-processors/archived/sub-processors_01092026/
+"Amazon Web Services, Inc.",amazon.com,Amazon Textract,Newly Seen (7 Days),2026-12-05,2026-12-05,86,United States,Not hiring,https://aws.amazon.com/compliance/sub-processors/archived/sub-processors_01092026/
+"Amazon Web Services, Inc.",amazon.com,Amazon Transcribe,Newly Seen (7 Days),2026-12-05,2026-12-05,86,United States,Not hiring,https://aws.amazon.com/compliance/sub-processors/archived/sub-processors_01092026/
+"Amazon Web Services, Inc.",amazon.com,Amazon Translate,Newly Seen (7 Days),2026-12-05,2026-12-05,86,United States,Not hiring,https://aws.amazon.com/compliance/sub-processors/archived/sub-processors_01092026/
+GitHub,github.com,Amazon Web Services,Newly Seen (7 Days),2026-12-04,2026-12-06,85,United States,Not hiring,https://docs.github.com/en/site-policy/privacy-policies/github-subprocessors
+GitHub,github.com,Anthropic,Newly Seen (7 Days),2026-12-04,2026-12-06,85,United States,Not hiring,https://docs.github.com/en/site-policy/privacy-policies/github-subprocessors
+GitHub,github.com,Cerebras,Newly Seen (7 Days),2026-12-04,2026-12-06,85,United States,Not hiring,https://docs.github.com/en/site-policy/privacy-policies/github-subprocessors
+GitHub,github.com,Cloudflare,Newly Seen (7 Days),2026-12-04,2026-12-06,85,United States,Not hiring,https://docs.github.com/en/site-policy/privacy-policies/github-subprocessors
+GitHub,github.com,DataDome Solutions Inc.,Newly Seen (7 Days),2026-12-04,2026-12-06,85,United States,Not hiring,https://docs.github.com/en/site-policy/privacy-policies/github-subprocessors
+GitHub,github.com,Elastic,Newly Seen (7 Days),2026-12-04,2026-12-06,85,United States,Not hiring,https://docs.github.com/en/site-policy/privacy-policies/github-subprocessors
+GitHub,github.com,Fastly,Newly Seen (7 Days),2026-12-04,2026-12-06,85,United States,Not hiring,https://docs.github.com/en/site-policy/privacy-policies/github-subprocessors
+GitHub,github.com,Fireworks AI,Newly Seen (7 Days),2026-12-04,2026-12-06,85,United States,Not hiring,https://docs.github.com/en/site-policy/privacy-policies/github-subprocessors
+GitHub,github.com,FullStory,Newly Seen (7 Days),2026-12-04,2026-12-06,85,United States,Not hiring,https://docs.github.com/en/site-policy/privacy-policies/github-subprocessors
+GitHub,github.com,Google Cloud,Newly Seen (7 Days),2026-12-04,2026-12-06,85,United States,Not hiring,https://docs.github.com/en/site-policy/privacy-policies/github-subprocessors
+GitHub,github.com,Hewlett Packard Limited,Newly Seen (7 Days),2026-12-04,2026-12-06,85,United States,Not hiring,https://docs.github.com/en/site-policy/privacy-policies/github-subprocessors
+GitHub,github.com,LambdaTest,Newly Seen (7 Days),2026-12-04,2026-12-06,85,United States,Not hiring,https://docs.github.com/en/site-policy/privacy-policies/github-subprocessors
+GitHub,github.com,Microsoft,Newly Seen (7 Days),2026-12-04,2026-12-06,85,United States,Not hiring,https://docs.github.com/en/site-policy/privacy-policies/github-subprocessors
+GitHub,github.com,Moveworks,Newly Seen (7 Days),2026-12-04,2026-12-06,85,United States,Not hiring,https://docs.github.com/en/site-policy/privacy-policies/github-subprocessors
+GitHub,github.com,Nexmo,Newly Seen (7 Days),2026-12-04,2026-12-06,85,United States,Not hiring,https://docs.github.com/en/site-policy/privacy-policies/github-subprocessors
+GitHub,github.com,Obsidian Security,Newly Seen (7 Days),2026-12-04,2026-12-06,85,United States,Not hiring,https://docs.github.com/en/site-policy/privacy-policies/github-subprocessors
+GitHub,github.com,OpenAI,Newly Seen (7 Days),2026-12-04,2026-12-06,85,United States,Not hiring,https://docs.github.com/en/site-policy/privacy-policies/github-subprocessors
+GitHub,github.com,Oracle,Newly Seen (7 Days),2026-12-04,2026-12-06,85,United States,Not hiring,https://docs.github.com/en/site-policy/privacy-policies/github-subprocessors
+GitHub,github.com,Pusher,Newly Seen (7 Days),2026-12-04,2026-12-06,85,United States,Not hiring,https://docs.github.com/en/site-policy/privacy-policies/github-subprocessors
+GitHub,github.com,Tines Automation Inc.,Newly Seen (7 Days),2026-12-04,2026-12-06,85,United States,Not hiring,https://docs.github.com/en/site-policy/privacy-policies/github-subprocessors
+GitHub,github.com,Twilio,Newly Seen (7 Days),2026-12-04,2026-12-06,85,United States,Not hiring,https://docs.github.com/en/site-policy/privacy-policies/github-subprocessors
+GitHub,github.com,xAI,Newly Seen (7 Days),2026-12-04,2026-12-06,85,United States,Not hiring,https://docs.github.com/en/site-policy/privacy-policies/github-subprocessors
+GitHub,github.com,Zendesk,Newly Seen (7 Days),2026-12-04,2026-12-06,85,United States,Not hiring,https://docs.github.com/en/site-policy/privacy-policies/github-subprocessors
+Meta,meta.com,Einheit,Newly Seen (7 Days),2026-12-03,2026-12-06,81,United States,Not hiring,https://www.meta.com/de/legal/meta-for-work/subprocessor-list/
+Cloudflare,cloudflare.com,"Area 1 Security, LLC",Newly Seen (7 Days),2026-12-04,2026-12-06,79,Global,Not hiring,https://www.cloudflare.com/gdpr/subprocessors/cloudflare-services/
+Cloudflare,cloudflare.com,Slack,Newly Seen (7 Days),2026-12-04,2026-12-06,79,United States,Not hiring,https://www.cloudflare.com/gdpr/subprocessors/cloudflare-services/
+Cloudflare,cloudflare.com,Zendesk,Newly Seen (7 Days),2026-12-04,2026-12-06,79,Global,Not hiring,https://www.cloudflare.com/gdpr/subprocessors/cloudflare-services/
+Cloudflare,cloudflare.com,Salesforce,Newly Seen (7 Days),2026-12-04,2026-12-06,79,United States,Not hiring,https://www.cloudflare.com/gdpr/subprocessors/cloudflare-services/
+Cloudflare,cloudflare.com,Google,Newly Seen (7 Days),2026-12-04,2026-12-06,79,United States,Not hiring,https://www.cloudflare.com/gdpr/subprocessors/cloudflare-services/
+Cloudflare,cloudflare.com,Oracle,Newly Seen (7 Days),2026-12-04,2026-12-06,79,United States,Not hiring,https://www.cloudflare.com/gdpr/subprocessors/cloudflare-services/
+Cloudflare,cloudflare.com,Amazon Web Services,Newly Seen (7 Days),2026-12-04,2026-12-06,79,United States,Not hiring,https://www.cloudflare.com/gdpr/subprocessors/cloudflare-services/
+Cloudflare,cloudflare.com,CoreWeave,Newly Seen (7 Days),2026-12-04,2026-12-06,79,United States,Not hiring,https://www.cloudflare.com/gdpr/subprocessors/cloudflare-services/
+Cloudflare,cloudflare.com,Nebius,Newly Seen (7 Days),2026-12-04,2026-12-06,79,Global,Not hiring,https://www.cloudflare.com/gdpr/subprocessors/cloudflare-services/
+Cloudflare,cloudflare.com,Anthropic,Newly Seen (7 Days),2026-12-04,2026-12-06,79,United States,Not hiring,https://www.cloudflare.com/gdpr/subprocessors/cloudflare-services/
+Cloudflare,cloudflare.com,OpenAI,Newly Seen (7 Days),2026-12-04,2026-12-06,79,Global,Not hiring,https://www.cloudflare.com/gdpr/subprocessors/cloudflare-services/
+Cloudflare,cloudflare.com,xAI,Newly Seen (7 Days),2026-12-04,2026-12-06,79,United States,Not hiring,https://www.cloudflare.com/gdpr/subprocessors/cloudflare-services/
+Cloudflare,cloudflare.com,Groq,Newly Seen (7 Days),2026-12-04,2026-12-06,79,United States,Not hiring,https://www.cloudflare.com/gdpr/subprocessors/cloudflare-services/
+Zendesk,zendesk.com,Smooch Technologies ULC,Newly Seen (7 Days),2026-12-04,2026-12-06,77,United States,Hiring (7 open roles),https://support.zendesk.com/hc/en-us/articles/4408883061530-Sub-processor-Policy
+Zendesk,zendesk.com,"Cleverly, Unipessoal, LDA",Newly Seen (7 Days),2026-12-04,2026-12-06,77,United States,Hiring (7 open roles),https://support.zendesk.com/hc/en-us/articles/4408883061530-Sub-processor-Policy
+Zendesk,zendesk.com,Tymeshift doo Novi Sad,Newly Seen (7 Days),2026-12-04,2026-12-06,77,United States,Hiring (7 open roles),https://support.zendesk.com/hc/en-us/articles/4408883061530-Sub-processor-Policy
+Zendesk,zendesk.com,Qualitista OÜ,Newly Seen (7 Days),2026-12-04,2026-12-06,77,United States,Hiring (7 open roles),https://support.zendesk.com/hc/en-us/articles/4408883061530-Sub-processor-Policy
